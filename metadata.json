@@ -1,0 +1,6 @@
+{
+  "name": "CV Builder",
+  "description": "A modern, professional CV & Resume Builder with AI-powered content polishing, customizable template styles, and local profile management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
